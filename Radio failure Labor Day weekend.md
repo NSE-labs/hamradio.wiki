@@ -26,3 +26,5 @@ I finished putting the radio back together and successfully tested it on a dummy
 So why did the radio fail in this way on Labor Day weekend? My guess is that it was due to transporting and/or handling and using the radio in field conditions. It may be that the wire was near failure before then, it's impossible to say. In any case it is a good reminder that desktop radios like the FT-840 really aren't built for handling in the field, they're designed to sit on a desk in a comfortable ham shack. And that's where this one will stay from now on.
 
 So now I have a need for a field radio. Stay tuned for further Wiki pages on that topic.
+
+[Back to the Home Page](https://github.com/NSE-labs/hamradio/wiki)
