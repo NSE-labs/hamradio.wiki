@@ -5,7 +5,7 @@ After making an initial quick contact we were unable to make further contacts. W
 
 After returning home I eventually dug into the radio to find out what went wrong.
 
-<center><img src="Images/IMG_0290.jpg" width=50%/></center>
+<img src="Images/IMG_0290.jpg" width=50%/>
 
 I spent a lot of time and even had some help tracing through the circuit but was unable to find a faulty component or connection. I was able to observe some very strange waveforms however.
 
@@ -15,7 +15,7 @@ This was supposed to be CW, in other words a pure sine wave. A similar waveform 
 
 After much searching without success, I decided to put the radio back together and set it aside for a while as I pursued other projects. However as I was putting it back together I noticed this wire. I've pulled it out of the bundle of other wires to make it more visible.
 
-![Bad wire](Images/IMG_0297.jpg)
+<img src="Images/IMG_0297.jpg" width=50%/>
 
 It was difficult to tell if the wire had been melted from heat, stretched from being in tension, or abraded from rubbing on the case. In any case it was clear that the connection was intermittent at best. It was a simple matter to correct this problem.
 
