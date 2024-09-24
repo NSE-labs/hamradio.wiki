@@ -7,3 +7,11 @@ I have one of these radios, unfortunately one of HF+6M final transistors gave up
 I believe this radio would make a great field radio if it could transmit again on HF+6M. It's rugged like a mobile radio should be, it can do up to 100 watts on HF+6M and can do VHF and UHF bands as well. Here's a [link](./FT100D.pdf) to the brochure if you're interested.
 
 I have a good copy of the [service manual](./FT-100_D_serv.pdf) and have looked into replacing the faulty transistor. Unfortunately the MRF255 transistor is unobtainium as far as I can tell. There is another transistor (which is also discontinued) that is supposed to be a direct replacement, the Polyfet SM724. I've only found [one vendor](https://www.rfparts.com/rftransistors/transistor-misc/transistor-misc-pt/sm724.html) with New Old Stock parts. They want $102.91 each for these parts, plus shipping. The final power amp stage uses two of the MRF255 transistors in a push-pull (class AB) cinfiguration. I haven't yet compared the datasheets for the MRF255 and SM724, but its unlikely they could be mixed and matched, so I'd need to buy two of the SM724 transistors and replace both MRF255s.
+
+I'm looking for transistors that are currently in production that might serve as substitutes. I've identified the ST Micro SD4931 as a possibility. I have the datasheet and need to compare all the specs with the MRF255 to see if it could be used as a replacement. These are currently selling for $76.24 each at Mouser. However their current stock is only 3 units and the factory lead time is 28 weeks. Digikey also sells them but has zero in stock. Newark no longer sells them. There is a higher power version of the SD4931, the SD4933 that Mouser has 118 in stock, but these go for $135.62 each.
+
+Keep in mind that I could buy another complete FT-100D radio on eBay for $400-$600.
+
+Here's a picture of the MRF255 transistors in the radio. The one on the left is hidden under the toroid transformer.
+
+![MRF255s](Images/fT-100D%20finals.jpg)
