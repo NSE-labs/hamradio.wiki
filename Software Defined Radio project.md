@@ -27,3 +27,6 @@ Here you see the Radioberry board mounted onto a Raspberry Pi. There are separat
 Here's the screen of the Raspberry Pi receiving signals on the 20M band.
 ![receiving](Images/IMG_0308.jpg)
 
+The Pi and Radioberry combination does get quite hot while operating, so next step will be to rig up a temporary fan for cooling while on the bench. 
+
+The Radioberry board puts out only a few milliwatts on the transmit port, and that port is connected pretty much directly to the AD9866 ADC/DAC chip without any protection. So its not really suitable for connection directly to an antenna. They do sell a "preamp" board that's designed to connect to the Radioberry board and provides 3-4 watts of output. I've purchased one of those as well - stay tuned for more on that.
