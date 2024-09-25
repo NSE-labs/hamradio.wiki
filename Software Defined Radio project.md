@@ -29,5 +29,5 @@ Here you see the Radioberry board mounted onto a Raspberry Pi. There are separat
 Here's the screen of the Raspberry Pi receiving signals on the 20M band.
 
  <video width="320" height="240" controls>
-  <source src="Images/IMG_0309.MOV" type="video/mov">
+  <source src="Images/IMG_0309.mp4" type="video/mp4">
 </video> 
