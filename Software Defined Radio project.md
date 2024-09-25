@@ -24,10 +24,6 @@ I have purchased a Radioberry board from Amazon - actually the first one I recei
 
 Here you see the Radioberry board mounted onto a Raspberry Pi. There are separate transmit and receive antenna connectors. The transmit is connected to a 50-ohm dummy load and the receive is connected to my outdoor dipole antenna.
 
+Here's the screen of the Raspberry Pi receiving signals on the 20M band.
 ![receiving](Images/IMG_0308.jpg)
 
-Here's the screen of the Raspberry Pi receiving signals on the 20M band.
-
-<video width="320" height="240" controls>
-  <source src="Images/IMG_0309.mp4" type="video/mp4">
-</video> 
