@@ -29,6 +29,12 @@ Here's the screen of the Raspberry Pi receiving signals on the 20M band.
 
 The Pi and Radioberry combination does get quite hot while operating, so I did rig up a fan for cooling while on the bench. 
 
+The Radioberry has a filter on the DAC output consisting of two  integrated 3rd-order low-pass filters in series (F401 and F402), both with a cutoff frequency of 50 MHz. The capacitor C402 is likely there for DC blocking and isn't doing much high-pass filtering, since a 100 nF capacitor has only 1.6 ohms impedance even down at 1 MHz. 
+
+![Schematic](Images/Radioberry%20TX%20schematic.JPG)
+
+Since the cutoff frequency of the Radioberry output filters is 50 MHz, they aren't going to help much with harmonics in ham bands below 10 and maybe 12 meters. 
+
 I made some measurements of the Radioberry output using the 'Tune' function of the piHPSDR software. This should put out a pure sine wave. Here's an oscilloscope view of the output waveform at 14.300 mHz.
 
 ![oscope view](Images/IMG_0311.jpg)
@@ -41,7 +47,7 @@ This frequency plot goes from 10 to 100 MHz. You can see the fundamental, a smal
 
 > For transmitters installed after January 1, 2003, the mean power of any spurious emission from a station transmitter or external RF power amplifier transmitting on a frequency below 30 MHz must be at least 43 dB below the mean power of the fundamental emission. For transmitters installed on or before January 1, 2003, the mean power of any spurious emission from a station transmitter or external RF power amplifier transmitting on a frequency below 30 MHz must not exceed 50 mW and must be at least 40 dB below the mean power of the fundamental emission. For a transmitter of mean power less than 5 W installed on or before January 1, 2003, the attenuation must be at least 30 dB. A transmitter built before April 15, 1977, or first marketed before January 1, 1978, is exempt from this requirement.    
 
-It's not good to feed a power amp with a signal that already violates requiements, since the amplifier will amplify the distortion along with the signal, and add some distortion as well. Then it will be that much harder to filter out the unwanted parts of the signal. In this design some type of bandpass filter will be required before the power amplifier.
+It's not good to feed a power amp with a signal that already violates requiements, since the amplifier will amplify the distortion along with the signal, and add some distortion as well. Then it will be that much harder to filter out the unwanted parts of the signal. In this design some type of band-specific bandpass filter will be required before the power amplifier.
 
 ```mermaid
 block-beta
