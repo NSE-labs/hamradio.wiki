@@ -61,3 +61,5 @@ block-beta
     PA-->LPF
     LPF-->Antenna
 ```
+
+Based on the oscilloscope measurement, the Radioberry is putting out about 1 V peak into the 50 ohm dummy load. This equates to 9.8 mW or 9.9 dBm. 
