@@ -10,7 +10,7 @@ I have a good copy of the [service manual](./FT-100_D_serv.pdf) and have looked 
 
 I'm also looking for transistors that are currently in production that might serve as substitutes. I've identified the ST Micro SD4931 as a possibility. I have the datasheet and need to compare all the specs with the MRF255 to see if it could be used as a replacement. These are currently selling for $76.24 each at Mouser. However their current stock is only 3 units and the factory lead time is 28 weeks. Digikey also sells them but has zero in stock. Newark no longer sells them. There is a higher power version of the SD4931, the SD4933 that Mouser has 118 in stock, but these go for $135.62 each.
 
-I'm trying to stick with transistors that have the same package as the MRF255, since these will fit and connect to the heatsink in the same way as the originals. It might be possible to kludge in transistors in a different package (TO-220 for instance) but it would be pretty drastic surgery to that area of the circuit board.
+I'm trying to stick with transistors that have the same package as the MRF255, since these will fit and connect to the heatsink in the same way as the originals. It might be possible to kludge in transistors in a different package (TO-220 for instance). If I could change to a different package it's possible that the MRF101AN/BN transistors from NXP might work. These are modern LDMOS transistors good for 100W from 1.8-250 MHz at 50V, and they sell for around $25.00 each. But they are in a TO-220 package. Datasheet is [here](https://www.mouser.com/datasheet/2/302/MRF101AN-1510799.pdf).
 
 Keep in mind that I could buy another complete FT-100D radio on eBay for $400-$600.
 
