@@ -37,7 +37,7 @@ Since the cutoff frequency of the Radioberry output filters is 50 MHz, they aren
 
 I made some measurements of the Radioberry output using the 'Tune' function of the piHPSDR software. This should put out a pure sine wave. Here's an oscilloscope view of the output waveform at 14.300 mHz.
 
-![oscope view](Images/IMG_0311.jpg)
+![oscope view](Images/IMG_0313.jpg)
 
 You can see that the output is not quite a pure sine wave. This became even more clear when I connected the spectrum analyzer.
 
