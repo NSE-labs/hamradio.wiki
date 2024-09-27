@@ -29,7 +29,7 @@ Here's the screen of the Raspberry Pi receiving signals on the 20M band.
 
 The Pi and Radioberry combination does get quite hot while operating, so I did rig up a fan for cooling while on the bench. 
 
-The Radioberry has a filter on the DAC output consisting of two  integrated 3rd-order low-pass filters in series (F401 and F402), both with a cutoff frequency of 50 MHz. The capacitor C402 is likely there for DC blocking and isn't doing much high-pass filtering, since a 100 nF capacitor has only 1.6 ohms impedance even down at 1 MHz. 
+The Radioberry has a filter on the DAC output consisting of two  integrated 3rd-order low-pass filters in series (F401 and F402, which are Murata NFL21SP506X1C3D), both with a cutoff frequency of 50 MHz. The capacitor C402 is likely there for DC blocking and isn't doing much high-pass filtering, since a 100 nF capacitor has only 1.6 ohms impedance even down at 1 MHz. 
 
 ![Schematic](Images/Radioberry%20TX%20schematic.JPG)
 
