@@ -2,7 +2,7 @@
 
 ![ad](Images/FT-100D%20ad%20picture.jpg)
 
-I have one of these radios, unfortunately one of HF+6M final transistors gave up the ghost and is now a dead short. I was able to cut one of the legs on this transistor so it's no longer turning red hot, and now the rest of the radio still works. VHF and UHF are fine and HF+6M works on receive.
+I have one of these radios, unfortunately one of the HF+6M final transistors gave up the ghost and is now a dead short. I was able to cut one of the legs on this transistor so it's no longer turning red hot, and now the rest of the radio still works. VHF and UHF are fine and HF+6M works on receive.
 
 I believe this radio would make a great field radio if it could transmit again on HF+6M. It's rugged like a mobile radio should be, it can do up to 100 watts on HF+6M and can do VHF and UHF bands as well. Here's a [link](./FT100D.pdf) to the brochure if you're interested.
 
@@ -17,3 +17,5 @@ Keep in mind that I could buy another complete FT-100D radio on eBay for $400-$6
 Here's a picture of the MRF255 transistors in the radio. The one on the left is hidden under the toroid transformer.
 
 ![MRF255s](Images/fT-100D%20finals.jpg)
+
+Update: As I was making further measurements I discovered that both MRF255 transistors have failed, on the second one the gate appears to be shorted to the source. The bias voltage was being pulled to zero until I disconnected the gate and then it returned to 2.5V which is a reasonable value for the bias voltage.
