@@ -63,13 +63,13 @@ block-beta
 ```
 
 ## Initial filter design
-Based on the oscilloscope measurement, the Radioberry is putting out about 1 V peak into the 50 ohm dummy load. This equates to 9.8 mW or 9.9 dBm. 
+Based on the oscilloscope measurement, at 14.300 MHz the Radioberry is putting out about 1 V peak into the 50 ohm dummy load. This equates to 9.8 mW or 9.9 dBm. So we're dealing with voltages and power levels that give us some options as far as component selection. 
 
 In order to design the initial filter we need to know the harmonics we're dealing with on all the bands. I don't have an antenna that supports 160M so let's start with 80M. I set the piHPSDR software to tune on 3.600 MHz and here's what I got on the spectrum analyzer:
 
 ![80M](Images/80M%20annotated.jpg)
 
-The first thing I noticed was that the fundamental frequency measured on the spectrum analyzer was 3.89 MHz even though I had set to tune frequency to 3.600 MHz. Hmmm. I decided to stop and connect a frequency counter to see what the Radioberry was really putting out.
+The first thing I noticed was that the fundamental frequency measured on the spectrum analyzer was 3.89 MHz even though I had set the tune frequency to 3.600 MHz. Hmmm. I decided to stop and connect a frequency counter to see what the Radioberry was really putting out.
 
 ![3600](Images/IMG_0317.jpg)
 
