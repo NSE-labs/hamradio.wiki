@@ -71,9 +71,7 @@ In order to design the initial filter we need to know the harmonics we're dealin
 
 The first thing I noticed was that the fundamental frequency measured on the spectrum analyzer was 3.89 MHz even though I had set the tune frequency to 3.600 MHz. Hmmm. I decided to stop and connect a frequency counter to see what the Radioberry was really putting out.
 
-<img src="Images/IMG_0317.jpg" width=50%/>
+<img src="Images/IMG_0318.jpg" width=50%/>
 
-Apologize for the poor image quality on the LED display, but it's displaying 3598.992 KHz, which is close to 3.600 MHz. So I'll need to do some checking on the spectrum analyzer before making further measurements. It has been complaining about a low battery so first step will be to replace that. 
-
-While I had the frequency counter connected, I adjusted the frequency calibration in the piHPSDR software and was able to achieve 3599.994 KHz on the frequency counter when tuning on 3.600 MHz. Not bad!
+Apologize for the poor image quality on the LED display, but it's displaying 3600.019 KHz, which is darn close to 3.600 MHz. So I'll need to do some checking on the spectrum analyzer before making further measurements. It has been complaining about a low battery so first step will be to replace that. 
 
