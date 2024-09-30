@@ -71,7 +71,7 @@ In order to design the initial filter we need to know the harmonics we're dealin
 
 The first thing I noticed was that the fundamental frequency measured on the spectrum analyzer was 3.89 MHz even though I had set the tune frequency to 3.600 MHz. Hmmm. I decided to stop and connect a frequency counter to see what the Radioberry was really putting out.
 
-![3600](Images/IMG_0317.jpg)
+<img src="Images/IMG_0317.jpg" width=50%/>
 
 Apologize for the poor image quality on the LED display, but it's displaying 3598.992 KHz, which is close to 3.600 MHz. So I'll need to do some checking on the spectrum analyzer before making further measurements. It has been complaining about a low battery so first step will be to replace that. 
 
