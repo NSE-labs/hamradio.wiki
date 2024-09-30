@@ -47,19 +47,33 @@ This frequency plot goes from 10 to 100 MHz. You can see the fundamental, a smal
 
 > For transmitters installed after January 1, 2003, the mean power of any spurious emission from a station transmitter or external RF power amplifier transmitting on a frequency below 30 MHz must be at least 43 dB below the mean power of the fundamental emission. For transmitters installed on or before January 1, 2003, the mean power of any spurious emission from a station transmitter or external RF power amplifier transmitting on a frequency below 30 MHz must not exceed 50 mW and must be at least 40 dB below the mean power of the fundamental emission. For a transmitter of mean power less than 5 W installed on or before January 1, 2003, the attenuation must be at least 30 dB. A transmitter built before April 15, 1977, or first marketed before January 1, 1978, is exempt from this requirement.    
 
-It's not good to feed a power amp with a signal that already violates requiements, since the amplifier will amplify the distortion along with the signal, and add some distortion as well. Then it will be that much harder to filter out the unwanted parts of the signal. In this design some type of band-specific bandpass filter will be required before the power amplifier.
+It's not good to feed a power amp with a signal that already violates requiements, since the amplifier will amplify the distortion along with the signal, and add some distortion as well. Then it will be that much harder to filter out the unwanted parts of the signal. In this design some type of initial filter will be required before the power amplifier.
 
 ```mermaid
 block-beta
     Radioberry
-    BP["Bandpass filter"]
+    IF["Initial filter"]
     PA["Power amp"]
     LPF["Low pass filter"]
     Antenna
-    Radioberry-->BP
-    BP-->PA
+    Radioberry-->IF
+    IF-->PA
     PA-->LPF
     LPF-->Antenna
 ```
 
+## Initial filter design
 Based on the oscilloscope measurement, the Radioberry is putting out about 1 V peak into the 50 ohm dummy load. This equates to 9.8 mW or 9.9 dBm. 
+
+In order to design the initial filter we need to know the harmonics we're dealing with on all the bands. I don't have an antenna that supports 160M so let's start with 80M. I set the piHPSDR software to tune on 3.600 MHz and here's what I got on the spectrum analyzer:
+
+![80M](Images/80M%20annotated.jpg)
+
+The first thing I noticed was that the fundamental frequency measured on the spectrum analyzer was 3.89 MHz even though I had set to tune frequency to 3.600 MHz. Hmmm. I decided to stop and connect a frequency counter to see what the Radioberry was really putting out.
+
+![3600](Images/IMG_0317.jpg)
+
+Apologize for the poor image quality on the LED display, but it's displaying 3598.992 KHz, which is close to 3.600 MHz. So I'll need to do some checking on the spectrum analyzer before making further measurements. It has been complaining about a low battery so first step will be to replace that. 
+
+While I had the frequency counter connected, I adjusted the frequency calibration in the piHPSDR software and was able to achieve 3599.994 KHz on the frequency counter when tuning on 3.600 MHz. Not bad!
+
