@@ -8,7 +8,7 @@ A hybrid SDR is a combination of traditional superhet receiver and transmitter t
 
 My favorite implementation of this is the sBitx developed by Ashhar Farhan VU2ESE. It is open source and available as a board or a fully tested unit. The original design documentation can be found [here](https://www.vu2ese.com/index.php/2022/07/20/the-sbitx-the-sdr-for-the-homebrewer/). They are already on the V3 version and many improvements have been made along the way.
 
-## Direct Conversion SDR
+## Direct Sampling SDR
 
 This is my preferred implementation, where the RF signal is digitized directly with a high-speed ADC/DAC combination. Most examples use an FPGA (Field Programmable Gate Array) to interface to the ADC/DAC since the data rates are too high for a normal processor to handle.
 
