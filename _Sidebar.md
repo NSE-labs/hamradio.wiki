@@ -1,6 +1,6 @@
 # Software Defined Radio
 
-- [Background](https://github.com/NSE-labs/hamradio/wiki/Software-Defined-Radio-project)
+- [Background](Software-Defined-Radio-project)
 
 # Radio repair
 - [Radio failure Labor day weekend](./Radio%20failure%20Labor%20Day%20weekend.md)
