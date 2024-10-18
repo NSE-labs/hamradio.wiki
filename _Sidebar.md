@@ -3,7 +3,7 @@
 - [Background](Software-Defined-Radio-project)
 
 # Radio repair
-- [Radio failure Labor day weekend(Radio-failure-Labor-Day-weekend)
+- [Radio failure Labor day weekend](Radio-failure-Labor-Day-weekend)
 - [FT100D](Possible-field-radio---FT-100D.md)
 
 # Equipment maintenance
