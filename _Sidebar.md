@@ -1,4 +1,4 @@
-# Software Defined Radio design
+# Software Defined Radio
 
 - [Background](./Software%20Defined%20Radio%20project.md)
 
