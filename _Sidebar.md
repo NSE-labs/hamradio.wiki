@@ -4,7 +4,7 @@
 
 # Radio repair
 - [Radio failure Labor day weekend](Radio-failure-Labor-Day-weekend)
-- [FT100D](Possible-field-radio-\--FT\-100D.md)
+- [FT100D](FT100D)
 
 # Equipment maintenance
 - [HP8568B Spectrum Analyzer battery replacement]()
