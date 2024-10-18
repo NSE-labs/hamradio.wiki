@@ -1,6 +1,6 @@
 # Software Defined Radio
 
-- [Background](./Software%20Defined%20Radio%20project.md)
+- [Background](Software%20Defined%20Radio%20project.md)
 
 # Radio repair
 - [Radio failure Labor day weekend](./Radio%20failure%20Labor%20Day%20weekend.md)
