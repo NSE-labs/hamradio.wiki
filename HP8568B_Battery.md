@@ -35,7 +35,7 @@ Here's the new battery soldered in. Notice I did this by trimming the leads of t
 
 Now the instructions say to short A15TP1-8 and A15TP1-9 but the instructions don't say where those pins are. The next two pictures show where they are. I shorted them with the red alligator clip.
 
-![Pic 7](images/HP8568B%20Battery%20Replacement/IMG_0340.jpg)
+![Pic 7](Images/HP8568B%20Battery%20Replacement/IMG_0340.jpg)
 
 ![Pic 8](Images/HP8568B%20Battery%20Replacement/IMG_0339.jpg)
 
