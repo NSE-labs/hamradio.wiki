@@ -5,7 +5,7 @@ First here's a [link](Images/HP8568B%20Battery%20Replacement/HP8568B%20Battery%2
 
 I was pleasantly surprised to find that Digikey had a replacement battery in stock that was an exact replacement. The Digikey part number is 439-1013-ND and the manufacturer part number is TL-5104/P.
 
-To replace the battery you have to turn the whole unit upside-down on the bench, which is not easy because the two parts together weigh around 200 pounds. I separated the two parts of the analyzer and re-assembled them upside-down on the bench to avoid hernia surgery. They need to be together since part of the replacement procedure involves turning the power on to clear the calibration memory.
+To replace the battery you have to turn the whole unit upside-down on the bench, which is not easy because the two parts together weigh around 200 pounds. I separated the two parts of the analyzer to avoid hernia surgery and re-assembled them upside-down on the bench. They need to be together since part of the replacement procedure involves turning the power on to clear the calibration memory.
 
 Here's the unit with the bottom cover removed. I love how HP put things together back in the day. No wonder it weighs so much!
 
