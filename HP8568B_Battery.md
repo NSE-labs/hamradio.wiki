@@ -1,4 +1,4 @@
-# HP 8568B Spectrum Analyzer</br>Battery Replacement
+# HP 8568B Spectrum Analyzer </br> Battery Replacement
 I'm writing this mostly so I remember how I did it in case I ever need to do it again.
 
 First here's a [link](Images/HP8568B%20Battery%20Replacement/HP8568B%20Battery%20Replacement.pdf) to the instructions from the HP service manual.
