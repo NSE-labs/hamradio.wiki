@@ -29,3 +29,4 @@ It might be good to have a bit more RAM on the Pi but for now everything is work
 
 The Pi and Radioberry combination does get quite hot while operating, so I did rig up a fan for cooling while on the bench. 
 
+[>>Next - Output Characterization](Radioberry-output-characterization)
