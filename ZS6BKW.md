@@ -17,7 +17,7 @@ The markers are set near the minimum SWR for each of the dips in the curve. Here
 - 160M - No way!
 - 80M - Minimum SWR is below the band. Not usable.
 - 40M - Minimum SWR is above the band. Possible to tune entire band with an external tuner.
-- 20M - Good for the phone portion of the band, minimum SWR 1.1 at 14.250 MHz.
+- 20M - Good for the phone portion of the band, minimum SWR 1.1 at 14.250 MHz. Entire band is easily tunable.
 - 17M - Minimum SWR is above the band. Possible to tune the entire band with an external tuner.
 - 15M - Nope. The ZS6BKW is known not to match this band.
 - 12M - Minimum SWR is above the band. Possible to tune the entire band with an external tuner.
