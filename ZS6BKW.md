@@ -71,4 +71,4 @@ Here are the approximate resonant frequencies for this antenna system. They are 
 
 I can see why this antenna system has been so good on 20 meters since it is resonant in the phone portion of that band with 42.5 ohms impedance.
 
-I'm toying with the idea of lengtening the dipole portion of the antenna to get the resonance at 7.6 MHz down into the 40M band. This would likely degrade performance on 20M but might improve some of the other bands where minimum SWR is above the band now.
+I'm toying with the idea of lengtening the dipole portion of the antenna to get the resonance at 7.6 MHz down into the 40M band. This would likely degrade performance on 20M but might improve some of the other bands where minimum SWR is above the band now. Probably add 3 or 4 feet to each end and then fold it back to move the resonance into the 40M band.
