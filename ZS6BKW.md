@@ -6,6 +6,14 @@ About 10 years ago I built a ZS6BKW antenna and have been using it ever since, w
 
 I didn't follow the usual pattern of using commercial 450 ohm window line as my feed line. Instead I made my own ladder line using electric fence insulators that I bought at the local Farm and Fleet, along with small wire ties to secure the two wires. I guarantee that it took more time to make this ladder line than the approximately $50.00 that it would have cost for 450 ohm window line would justify.
 
+Here's what the ladder line looks like.
+
+![ladder line](Images/ZS6BKW%20Antenna/IMG_0349.jpg)
+
+You can see that it connects to a 1:1 balun where the coac is connected. It feeds horizontally onto the antenna like this.
+
+![feed line](Images/ZS6BKW%20Antenna/IMG_0350.jpg)
+
 When I built the antenna I didn't have a good way to measure the SWR on all the bands, I simply tested it by seeing which bands my antenna tuner would match. Now I have a Nano VNA and I decided to do some serious analysis of the antenna. Boy did I learn a few things.
 
 I used the Nano VNA Saver program on my PC to capture the data. Here's the analysis across the HF bands.
