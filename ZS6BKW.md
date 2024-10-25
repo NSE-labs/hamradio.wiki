@@ -4,7 +4,8 @@ Fall seems to be the time I start thinking about antennas. You'd think it would 
 
 About 10 years ago I built a ZS6BKW antenna and have been using it ever since, with only one interval where it had to come down for tree removal. Here's a link to a [description](Images/ZS6BKW%20Antenna/The-ZS6BKW-Multiband-HF-Antenna.pdf) of this antenna.
 
-I didn't follow the usual pattern of using commercial 450 ohm window line as my feed line. Instead I made my own ladder line using electric fence insulators that I bought at the local Farm and Fleet, along with small wire ties to secure the two wires. I guarantee that it took more time to make this ladder line than the approximately $50.00 that it would have cost for 450 ohm window line would justify.
+I didn't follow the usual pattern of using commercial 450 ohm window line as my feed line. Instead I made my own ladder line using electric fence insulators that I bought at the local Farm and Fleet, along with small wire ties to secure the two wires. I guarantee that it took more time to make this ladder line than the approximately $50.00 that it would have cost for 450 ohm window line would justify. The ladder line consists of 14 guage insulated wire separated by the 4-inch insulators, which theory says should result in around 600 ohms impedance.
+
 
 Here's what the ladder line looks like.
 
