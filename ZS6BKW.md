@@ -10,7 +10,7 @@ Here's what the ladder line looks like.
 
 ![ladder line](Images/ZS6BKW%20Antenna/IMG_0349.jpg)
 
-You can see that it connects to a 1:1 balun where the coac is connected. It feeds horizontally onto the antenna like this.
+You can see that it connects to a 1:1 balun where the coax is connected that goes back to the shack. It feeds horizontally onto the antenna like this.
 
 ![feed line](Images/ZS6BKW%20Antenna/IMG_0350.jpg)
 
