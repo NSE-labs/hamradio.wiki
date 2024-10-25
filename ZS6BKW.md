@@ -24,4 +24,40 @@ The markers are set near the minimum SWR for each of the dips in the curve. Here
 - 10M - Minimum SWR is too high in the band. Possible to tune the entire band with an external tuner.
 - 6M (not shown) - Minimum SWR is slightly above the band. Possible to tune the entire band with an external tuner.
 
-This matches my experience using the antenna over the last 10 years. Can it be improved? Stay tuned.
+This matches my experience using the antenna over the last 10 years. 
+
+I also used the Smith Chart plot to measure the frequencies where the antenna system is resonant. Note that resonance is not the same as minimum SWR. Resonance is defined as the point where the capacitive and inductive reactance cancel and the impedance is purely resistive. This is found on the Smith Chart where the plot crosses the center horizontal axis. Here's an example of a scan from 1.8 to 3.5 MHz where the antenna system is resonant on two frequencies indicated by the markers. 
+
+![Smith resonance](Images/ZS6BKW%20Antenna/Smith%20example.JPG)
+
+Here are the approximate resonant frequencies for this antenna system. They are not exact (j value is not quite zero) because the scan only samples discreet frequencies, these are the closest match that was sampled.
+
+|Resonant Frequency|Impedance|
+|---|---|
+|2.79910 MHz|3.5 $\Omega$ + j2.26 m $\Omega$|
+|3.24245 MHz|222 $\Omega$ - j215 m $\Omega$|
+|4.06977 MHz|2.88 $\Omega$ + j4.54 m $\Omega$ |
+|6.86451 MHz|538 $\Omega$ - j743 m $\Omega$ |
+|7.60845 MHz|43.2 $\Omega$ + j43.4 m $\Omega$ |
+|8.09078 MHz|321 $\Omega$ + j566 m $\Omega$ |
+|10.93000 MHz|3.36 $\Omega$ + j1.45 m $\Omega$ |
+|13.8822 MHz|273 $\Omega$ - j28.9 m $\Omega$ |
+|14.2516 MHz|42.5 $\Omega$ + j40.5 m $\Omega$ |
+|15.1920 MHz|539 $\Omega$ - j778 m $\Omega$ |
+|17.9390 MHz|8.78 $\Omega$ - j4.45 m $\Omega$ |
+|18.8531 MHz|26 $\Omega$ + j0.94 m $\Omega$ |
+|18.9556 MHz|21 $\Omega$ + j8.05 m $\Omega$ |
+|22.0949 MHz|637 $\Omega$ + j2.02 $\Omega$ |
+|24.9584 MHz|15.1 $\Omega$ + j4.69 m $\Omega$ |
+|25.2578 MHz|35.4 $\Omega$ - j5.89 m $\Omega$ |
+|26.1130 MHz|7.45 $\Omega$ - j3.06 m $\Omega$ |
+|29.2384 MHz|235 $\Omega$ - j223 m $\Omega$ |
+|33.0485 MHz|6.42 $\Omega$ + j9.43 m $\Omega$ |
+|37.2370 MHz|330 $\Omega$ + j283 m $\Omega$ |
+|40.2959 MHz|11.4 $\Omega$ - j11 m $\Omega$ |
+|44.2169 MHz|21 $\Omega$ + j8.05 m $\Omega$ |
+|47.3299 MHz|17.2 $\Omega$ - j2.74 m $\Omega$ |
+|47.6057 MHz|25.1 $\Omega$ - j12.7 m $\Omega$ |
+|48.2072 MHz|13.7 $\Omega$ - j2.18 m $\Omega$ |
+|51.4051 MHz|256 $\Omega$ - j151 m $\Omega$ |
+
