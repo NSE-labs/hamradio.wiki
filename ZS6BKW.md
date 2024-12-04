@@ -72,4 +72,42 @@ Here are the approximate resonant frequencies for this antenna system. They are 
 
 I can see why this antenna system has been so good on 20 meters since it is resonant in the phone portion of that band with 42.5 ohms impedance.
 
-I'm toying with the idea of lengtening the dipole portion of the antenna to get the resonance at 7.6 MHz down into the 40M band. This would likely degrade performance on 20M but might improve some of the other bands where minimum SWR is above the band now. Probably add 3 or 4 feet to each end and then fold it back to move the resonance into the 40M band.
+## Raising the antenna
+
+Over the Thanksgiving weekend we had a little fun out in the cold with the arborist throw line. We managed to get the main antenna rope to the top of the pine tree instead of 2/3 of the way up where it had previously been. And we raised the ends of the antenna so that it is now flat instead of the previous inverted-V configuration. This gets the antenna height well above the height of the house roof for the entire length of the antenna.
+
+I measured the resonance points of the antenna and they were exactly the same as before. I thought raising the antenna and changing the configuration to flat might affect these resonance points but it did not.
+
+The most important characteristic of any antenna is how it performs. To get a feel for this I used WSPR to measure how I was getting out on the various bands with the antenna in its new higher position. I started on 17M because my tuner happened to be already set for that band. The radio was set to 10 watts output. Here's the result.
+
+![17M 10W](Images/ZS6BKW%20Antenna/WSPR%2017M%2010W.JPG)
+
+As you can see it does very well in the ENE and WSW directions, which makes sense since this is broadside to the antenna as it is mounted. This is great for hitting Europe and Australia/New Zealand.
+
+I reduced the radio power to 5 watts for the remaining test. Here's 40 meters.
+
+![40M 5W](Images/ZS6BKW%20Antenna/WSPR%2040M%205W.JPG)
+
+Directionality is about the same with more contacts concentrated closer in, as expected on this band.
+
+Here's 30 meters.
+
+![30M 5W](Images/ZS6BKW%20Antenna/WSPR%2030M%205%20W.JPG)
+
+I didn't leave it on 30 meters as long as I did the other bands. It's not a band I tend to use much.
+
+Here's 20 meters.
+
+![20M 5W](Images/ZS6BKW%20Antenna/WSPR%2020M%205W.JPG)
+
+I tried 12 meters but the band was not open at all and I only left it on this band a short time.
+
+![12M 5W](Images/ZS6BKW%20Antenna/WSPR%2012M%205W.JPG)
+
+And finally here is 10 meters. Notice that at the higher frequency the antenna is becoming more omnidirectional, as expected.
+
+![10M 5W](Images/ZS6BKW%20Antenna/WSPR%2010M%205W.JPG)
+
+## Future
+
+I'm toying with the idea of lengthening the dipole portion of the antenna to get the resonance at 7.6 MHz down into the 40M band. This would likely degrade performance on 20M but might improve some of the other bands where minimum SWR is above the band now. Probably add 3 or 4 feet to each end and then fold it back to move the resonance into the 40M band.
