@@ -84,7 +84,7 @@ The most important characteristic of any antenna is how it performs. To get a fe
 
 As you can see it does very well in the ENE and WSW directions, which makes sense since this is broadside to the antenna as it is mounted. This is great for hitting Europe and Australia/New Zealand.
 
-I reduced the radio power to 5 watts for the remaining test. Here's 40 meters.
+I reduced the radio power to 5 watts for the remaining tests. Here's 40 meters.
 
 ![40M 5W](Images/ZS6BKW%20Antenna/WSPR%2040M%205W.JPG)
 
